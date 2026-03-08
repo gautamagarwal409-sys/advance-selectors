@@ -1,0 +1,61 @@
+body{
+font-family: Arial, sans-serif;
+background-color: black;
+color: white;
+}
+
+h1{
+color: red;
+}
+
+/*Attribute selector*/
+a {
+color: blue;
+text-decoration: none;
+}
+
+a:hover {
+color: red;
+}
+
+/*child selector*/
+ul li {
+    font-weight: bold;
+}
+
+/*sibiling selector*/
+h1 + p {
+   background-color: tomato;
+   padding: 10px;
+   border-radius: 5px;
+}
+
+/* : hover pseudo class */
+ul li:hover {
+    color: green;
+}
+
+/* : nth-child pseudo class */
+ul li:nth-child(2) {
+    color: orange;
+}
+
+/* : not(selector) pseudo class */
+p:not(:first-of-child) {
+    text-decoration: underline;
+}
+
+/*:: before pseudo element*/
+ul li::before {
+    content: "• ";
+    color: yellow;
+/*:: after pseudo element*/
+a::after {
+    content: " (external link)";
+    font-size: 0.8em;
+    color: gray;
+}
+/*::first-letter pseudo element*/p::first-letter {
+    font-size: 200%
+    color: purple;
+}
